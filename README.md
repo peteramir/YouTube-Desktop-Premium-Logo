@@ -1,2 +1,13 @@
-# YouTube-Desktop-Premium-Logo
-Replace the default YouTube Desktop logo with a Premium-style logo. Lightweight, open-source, and supports both light and dark themes. Available as a userscript and Chrome extension.
+## Disclaimer
+
+This is an unofficial, open-source project and is not affiliated
+with, endorsed by, or sponsored by Google or YouTube.
+
+This project only modifies the visual appearance of the YouTube
+logo and does not unlock any YouTube Premium features.
+
+All trademarks and logos belong to their respective owners.
+
+## License
+
+The original source code is licensed under the MIT License.
