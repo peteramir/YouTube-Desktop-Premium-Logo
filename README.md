@@ -1,3 +1,12 @@
+# Option 1
+
+Intall userscript ( recommended ): [here](https://update.greasyfork.org/scripts/612079/YouTube%20Desktop%20Premium%20Logo.user.js).
+benefits: auto-update.
+
+# Option 2
+
+Install chrome extension V3: [here]()
+
 ## Disclaimer
 
 This is an unofficial, open-source project and is not affiliated
