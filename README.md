@@ -1,6 +1,12 @@
 # YouTube Desktop Premium Logo
 
-<img src="https://github.com/peteramir/YouTube-Desktop-Premium-Logo/blob/main/YouTube-Premium.jpg" alt="Youtube Premium icon">
+Before
+
+<img src="https://github.com/peteramir/YouTube-Desktop-Premium-Logo/blob/main/Before.png" alt="Before">
+
+After
+
+<img src="https://github.com/peteramir/YouTube-Desktop-Premium-Logo/blob/main/After.png" alt="After">
 
 Replace the YouTube logo in the desktop header with a Premium-style logo. It adapts to light and dark themes and hides the country code next to the logo.
 
