@@ -54,6 +54,8 @@ I tested the TV project on **Samsung Tizen 4.0**. It works with YouTube’s TV i
 
 - [An alternative Youtube app for Samsung TVs Ad-free](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0)
 
+- [Youtube Desktop Playlist Grid](https://github.com/peteramir/YouTube-Desktop-Playlist-Grid)
+
 - [YouTube Desktop Original Video Titles](https://github.com/peteramir/YouTube-Desktop-Original-Video-Titles)
 
 - [YouTube Desktop Word by Word Subtitles](https://github.com/peteramir/YouTube-Desktop-Word-by-Word-Subtitles)
